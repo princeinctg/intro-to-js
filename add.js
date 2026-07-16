@@ -11,3 +11,9 @@ console.log(fullName)
 const numberString = '20';
 const number = parseInt(numberString)
 console.log(typeof number);
+
+const firstNumber = 0.1;
+const lastNumber = 0.2;
+const total = firstNumber + lastNumber;
+const totalTwoDecimal =total ;
+console.log(total.toFixed(2));
